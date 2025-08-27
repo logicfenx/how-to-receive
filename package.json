@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/how-to-receive",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a how-to-receive",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/how-to-receive.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://transpero.net/how-to-receive-sms-without-sim-card/"
+    },
+    "homepage": "https://transpero.net/how-to-receive-sms-without-sim-card/"
+}
